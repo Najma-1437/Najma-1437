@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmg4RC604VoqFXAE7RSJso_uJ6VNB95d7XCQ&s" alt="Welcome Banner" width="800"/>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmg4RC604VoqFXAE7RSJso_uJ6VNB95d7XCQ&s" alt="Welcome Banner" width="1000"/>
 </div
 
 ---
