@@ -19,8 +19,7 @@ I have specialized in Python, HTML, MySQL, JavaScript  and currently specializin
 
 <div align="left">
  
-  <a href="https://linkedin.com/in/najma-ahmed-633902306" target="_blank"><img src="https://img.shields.io/badge/:badgeContent?style=for-the-badge&logo=python&logoColor=white&label=Python&color=FFC0CB
-" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/najma-ahmed-633902306" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   
   
  
